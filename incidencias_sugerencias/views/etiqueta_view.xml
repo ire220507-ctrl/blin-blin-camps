@@ -1,0 +1,18 @@
+﻿<odoo>
+    <record id="view_gestion_etiqueta_list" model="ir.ui.view">
+        <field name="name">gestion.etiqueta.list</field>
+        <field name="model">gestion.etiqueta</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="nombre"/>
+                <field name="color"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_etiquetas" model="ir.actions.act_window">
+        <field name="name">Etiquetas</field>
+        <field name="res_model">gestion.etiqueta</field>
+        <field name="view_mode">list</field>
+    </record>
+</odoo>

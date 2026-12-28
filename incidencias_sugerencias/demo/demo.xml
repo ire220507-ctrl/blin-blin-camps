@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data noupdate="1">
+
+        <!-- Tarea 1 -->
+        <record id="demo_tarea_1" model="gestion.tarea">
+            <field name="nombre">Preparar reunión semanal del equipo</field>
+            <field name="prioridad">alta</field>
+            <field name="fecha_limite">2026-12-15</field>
+            <field name="horas_estimadas">2.0</field>
+            <field name="notas">Preparar los puntos que se tratarán en la reunión.</field>
+        </record>
+
+        <!-- Tarea 2 -->
+        <record id="demo_tarea_2" model="gestion.tarea">
+            <field name="nombre">Revisar tareas pendientes</field>
+            <field name="prioridad">media</field>
+            <field name="fecha_limite">2026-12-18</field>
+            <field name="horas_estimadas">3.0</field>
+            <field name="notas">Comprobar el estado de las tareas del equipo.</field>
+        </record>
+
+        <!-- Tarea 3 -->
+        <record id="demo_tarea_3" model="gestion.tarea">
+            <field name="nombre">Actualizar planificación del proyecto</field>
+            <field name="prioridad">baja</field>
+            <field name="fecha_limite">2026-12-20</field>
+            <field name="horas_estimadas">1.5</field>
+            <field name="notas">Actualizar las fechas y la planificación.</field>
+        </record>
+
+        <!-- Etiqueta 1 -->
+        <record id="demo_etiqueta_1" model="gestion.etiqueta">
+            <field name="nombre">Reuniones</field>
+            <field name="color">2</field>
+        </record>
+
+        <!-- Etiqueta 2 -->
+        <record id="demo_etiqueta_2" model="gestion.etiqueta">
+            <field name="nombre">Planificación</field>
+            <field name="color">5</field>
+        </record>
+
+    </data>
+</odoo>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!-- Menú principal -->
+    <menuitem
+        id="menu_gestion"
+        name="Gestión"
+        sequence="10"
+        web_icon="gestion_equipo,static/description/icon.png"
+    />
+
+    <!-- Submenús -->
+    <menuitem
+        id="menu_tareas"
+        name="Tareas"
+        parent="menu_gestion"
+        action="action_tareas"
+        sequence="10"
+    />
+
+    <menuitem
+        id="menu_etiquetas"
+        name="Etiquetas"
+        parent="menu_gestion"
+        action="action_etiquetas"
+        sequence="20"
+    />
+</odoo>
